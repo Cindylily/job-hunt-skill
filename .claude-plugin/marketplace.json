@@ -1,0 +1,13 @@
+{
+  "name": "job-hunt-skill",
+  "plugins": [
+    {
+      "name": "job-hunt",
+      "source": {
+        "source": "github",
+        "repo": "Cindylily/job-hunt-skill"
+      },
+      "description": "A Claude Code job hunt skill that goes beyond search — it ranks JDs by match score, tailors your resume for each position, benchmarks your LinkedIn against top candidates, and runs 4-round mock interviews (3 tech + 1 HR) with personalized study plans generated from your real performance. Covers HK & CN markets: Web3 / AI / Fintech / Bank / Securities."
+    }
+  ]
+}
